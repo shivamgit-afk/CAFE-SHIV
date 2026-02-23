@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Café Shivam — A premium cafe experience in Mumbai. Globally inspired, locally rooted cuisine and artisanal coffee.">
+  <meta name="keywords" content="cafe, coffee, mumbai, espresso, latte, cafe shivam, breakfast, smoothie bowls">
+  <title>Café Shivam | For Happiness</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="Café Shivam Logo" class="logo__img">
+        <div class="logo__text">Café <span>Shivam</span></div>
+      </a>
+
+      <nav class="nav">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#about" class="nav__link">Soft Opening</a></li>
+          <li><a href="#menu" class="nav__link">Menu</a></li>
+          <li><a href="#features" class="nav__link">Gallery</a></li>
+          <li><a href="#contact" class="nav__link">Contact Us</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <img src="images/hero-bg.png" alt="Beautiful cafe interior with warm lighting" loading="eager">
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <p class="hero__subtitle">Welcome to Café Shivam</p>
+      <h1 class="hero__title">For Happiness</h1>
+      <div class="hero__divider"></div>
+      <p class="hero__tagline">Find What Makes Your Soul Sparkle</p>
+    </div>
+
+    <!-- Booking Widget -->
+    <div class="booking-widget">
+      <div class="booking-widget__inner">
+        <span class="booking-widget__label">Book a Table</span>
+        <div class="booking-widget__field">
+          <select class="booking-widget__select" id="bookPeople" aria-label="Number of people">
+            <option value="" disabled selected>People</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4">4 People</option>
+            <option value="5">5 People</option>
+            <option value="6">6 People</option>
+            <option value="7">7 People</option>
+            <option value="8">8 People</option>
+            <option value="9">9 People</option>
+            <option value="10+">10+ People</option>
+          </select>
+          <span class="booking-widget__select-arrow">▼</span>
+        </div>
+        <div class="booking-widget__field">
+          <select class="booking-widget__select" id="bookTime" aria-label="Select time">
+            <option value="" disabled selected>Time Slot</option>
+            <option value="09:00">09:00 AM</option>
+            <option value="10:00">10:00 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="12:00">12:00 PM</option>
+            <option value="13:00">01:00 PM</option>
+            <option value="14:00">02:00 PM</option>
+            <option value="15:00">03:00 PM</option>
+            <option value="16:00">04:00 PM</option>
+            <option value="17:00">05:00 PM</option>
+            <option value="18:00">06:00 PM</option>
+            <option value="19:00">07:00 PM</option>
+            <option value="20:00">08:00 PM</option>
+            <option value="21:00">09:00 PM</option>
+            <option value="22:00">10:00 PM</option>
+          </select>
+          <span class="booking-widget__select-arrow">▼</span>
+        </div>
+        <button class="booking-widget__btn" id="bookBtn">Book</button>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / INTRO SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid reveal">
+        <div class="about__text-content">
+          <p class="section-label">About Us</p>
+          <h2 class="section-title">Experience Globally Inspired, Locally Rooted Cuisine</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">At Café Shivam, we blend the world's finest culinary traditions with the warmth of
+            Mumbai's local flavors. Every dish and every cup tells a story of passion, quality, and community.</p>
+          <blockquote class="about__quote">"Where every sip of coffee and every bite of food is crafted to make your
+            soul sparkle."</blockquote>
+        </div>
+        <div class="about__images">
+          <div class="about__img">
+            <img src="images/feature-coffee.png" alt="Barista crafting latte art" loading="lazy">
+          </div>
+          <div class="about__img">
+            <img src="images/feature-taste.png" alt="Premium dessert with coffee" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features__header">
+        <p class="section-label">Why Choose Us</p>
+        <h2 class="section-title">What Makes Us Special</h2>
+        <p class="section-desc">Three pillars that define the Café Shivam experience</p>
+      </div>
+
+      <div class="features__grid">
+        <article class="feature-card">
+          <div class="feature-card__img">
+            <img src="images/feature-place.png" alt="Beautiful cafe interior" loading="lazy">
+            <div class="feature-card__img-overlay"></div>
+            <span class="feature-card__number">01</span>
+          </div>
+          <div class="feature-card__body">
+            <h3 class="feature-card__title">Beautiful Place</h3>
+            <p class="feature-card__text">Explore our menu of delicious brews, from classic espresso to specialty
+              lattes. Each cup is carefully crafted to ensure a delightful experience.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__img">
+            <img src="images/feature-coffee.png" alt="Barista crafting latte art" loading="lazy">
+            <div class="feature-card__img-overlay"></div>
+            <span class="feature-card__number">02</span>
+          </div>
+          <div class="feature-card__body">
+            <h3 class="feature-card__title">Feel The Coffee</h3>
+            <p class="feature-card__text">Each cup is a journey of rich flavors and quality ingredients, designed to
+              awaken your senses and brighten your day.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__img">
+            <img src="images/feature-taste.png" alt="Premium cafe dessert and coffee" loading="lazy">
+            <div class="feature-card__img-overlay"></div>
+            <span class="feature-card__number">03</span>
+          </div>
+          <div class="feature-card__body">
+            <h3 class="feature-card__title">Full Taste</h3>
+            <p class="feature-card__text">Whether you're starting your day or catching up with friends, our passion for
+              full-bodied flavors ensures a memorable visit every time.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="menu-section__header">
+        <p class="section-label">Our Offerings</p>
+        <h2 class="section-title">Check Our Menu</h2>
+        <p class="section-desc">A curated selection of handcrafted beverages, artisan meals, and seasonal specials</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-tab="coffee">Hot Coffee</button>
+        <button class="menu-tab" data-tab="cold">Cold Brews</button>
+        <button class="menu-tab" data-tab="breakfast">All Day Breakfast</button>
+        <button class="menu-tab" data-tab="bowls">Smoothie Bowls</button>
+        <button class="menu-tab" data-tab="soups">Soups</button>
+        <button class="menu-tab" data-tab="indian">Indian Favorites</button>
+        <button class="menu-tab" data-tab="coolers">Coolers</button>
+      </div>
+
+      <!-- Coffee Panel -->
+      <div class="menu-panel active" id="panel-coffee">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Espresso</div>
+              <div class="menu-item__desc">Traditional Italian style, bold &amp; intense single shot</div>
+            </div>
+            <div class="menu-item__price">₹ 175</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Cappuccino</div>
+              <div class="menu-item__desc">Classic espresso with velvety steamed milk &amp; foam</div>
+            </div>
+            <div class="menu-item__price">₹ 220</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Caffè Latte</div>
+              <div class="menu-item__desc">Smooth espresso blended with steamed milk, light foam art</div>
+            </div>
+            <div class="menu-item__price">₹ 220</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Cortado</div>
+              <div class="menu-item__desc">Espresso gently cut with a small splash of warm milk</div>
+            </div>
+            <div class="menu-item__price">₹ 190</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Macchiato</div>
+              <div class="menu-item__desc">Bold espresso marked with a dollop of foamed milk</div>
+            </div>
+            <div class="menu-item__price">₹ 190</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>French Press</div>
+              <div class="menu-item__desc">Full-bodied manual brew, rich &amp; aromatic</div>
+            </div>
+            <div class="menu-item__price">₹ 250</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Pour Over</div>
+              <div class="menu-item__desc">Single-origin, hand-poured precision brew</div>
+            </div>
+            <div class="menu-item__price">₹ 280</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Nutella Hot Chocolate</div>
+              <div class="menu-item__desc">Rich Belgian chocolate with hazelnut spread &amp; cream</div>
+            </div>
+            <div class="menu-item__price">₹ 340</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cold Brews Panel -->
+      <div class="menu-panel" id="panel-cold">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Classic Cold Brew</div>
+              <div class="menu-item__desc">Slow-steeped 20-hour cold brew, smooth &amp; refreshing</div>
+            </div>
+            <div class="menu-item__price">₹ 225</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Iced Latte</div>
+              <div class="menu-item__desc">Chilled espresso over ice with fresh cold milk</div>
+            </div>
+            <div class="menu-item__price">₹ 240</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Vietnamese Iced Coffee</div>
+              <div class="menu-item__desc">Strong drip coffee with condensed milk over ice</div>
+            </div>
+            <div class="menu-item__price">₹ 260</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Iced Mocha</div>
+              <div class="menu-item__desc">Espresso, rich chocolate, cold milk &amp; ice</div>
+            </div>
+            <div class="menu-item__price">₹ 280</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Cold Brew Tonic</div>
+              <div class="menu-item__desc">Cold brew with sparkling tonic water &amp; citrus</div>
+            </div>
+            <div class="menu-item__price">₹ 275</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Affogato</div>
+              <div class="menu-item__desc">Vanilla gelato drowned in a hot shot of espresso</div>
+            </div>
+            <div class="menu-item__price">₹ 295</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Breakfast Panel -->
+      <div class="menu-panel" id="panel-breakfast">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Classic Bircher Muesli</div>
+              <div class="menu-item__desc">Greek yogurt, apple, pear, chia seeds &amp; honey oats</div>
+            </div>
+            <div class="menu-item__price">₹ 325</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Biscoff Oats Jar</div>
+              <div class="menu-item__desc">Biscoff paste, peanut butter, crumble &amp; overnight oats</div>
+            </div>
+            <div class="menu-item__price">₹ 325</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>American Style Pancakes</div>
+              <div class="menu-item__desc">Fluffy pancakes with honey, melted butter, granola &amp; banana</div>
+            </div>
+            <div class="menu-item__price">₹ 325</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Avocado Toast</div>
+              <div class="menu-item__desc">Smashed avocado on sourdough with chili flakes &amp; seeds</div>
+            </div>
+            <div class="menu-item__price">₹ 345</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Eggs Benedict</div>
+              <div class="menu-item__desc">Poached eggs on English muffin with hollandaise sauce</div>
+            </div>
+            <div class="menu-item__price">₹ 395</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>French Toast</div>
+              <div class="menu-item__desc">Brioche toast with maple syrup, berries &amp; whipped cream</div>
+            </div>
+            <div class="menu-item__price">₹ 335</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smoothie Bowls Panel -->
+      <div class="menu-panel" id="panel-bowls">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Purple Açaí Berry Bowl</div>
+              <div class="menu-item__desc">Açaí berries, Brazilian superfruit, granola, banana &amp; honey</div>
+            </div>
+            <div class="menu-item__price">₹ 395</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Tropical Mango Bowl</div>
+              <div class="menu-item__desc">Fresh mango, coconut, granola, chia seeds &amp; passion fruit</div>
+            </div>
+            <div class="menu-item__price">₹ 375</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Green Detox Bowl</div>
+              <div class="menu-item__desc">Spinach, banana, kiwi, matcha powder &amp; hemp seeds</div>
+            </div>
+            <div class="menu-item__price">₹ 365</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Berry Bliss Bowl</div>
+              <div class="menu-item__desc">Mixed berries, Greek yogurt, almond butter &amp; coconut flakes</div>
+            </div>
+            <div class="menu-item__price">₹ 385</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soups Panel -->
+      <div class="menu-panel" id="panel-soups">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Wild Mushroom Soup</div>
+              <div class="menu-item__desc">Button &amp; shiitake mushroom purée with brown butter</div>
+            </div>
+            <div class="menu-item__price">₹ 265</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Thai Coconut Soup</div>
+              <div class="menu-item__desc">Lime leaf, galangal, lime &amp; chilies in creamy coconut</div>
+            </div>
+            <div class="menu-item__price">₹ 265</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Roasted Tomato Basil</div>
+              <div class="menu-item__desc">Slow-roasted tomatoes, fresh basil &amp; cream swirl</div>
+            </div>
+            <div class="menu-item__price">₹ 245</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Broccoli Cheddar</div>
+              <div class="menu-item__desc">Creamy broccoli soup with sharp cheddar &amp; croutons</div>
+            </div>
+            <div class="menu-item__price">₹ 275</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indian Favorites Panel -->
+      <div class="menu-panel" id="panel-indian">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Vegetable Paniyaram</div>
+              <div class="menu-item__desc">Savoury ball-shaped dumplings with coconut chutney</div>
+            </div>
+            <div class="menu-item__price">₹ 225</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Multigrain Dosa</div>
+              <div class="menu-item__desc">Ragi, oats, jowar &amp; bajra crispy dosa with sambar</div>
+            </div>
+            <div class="menu-item__price">₹ 225</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Masala Chai Kulhad</div>
+              <div class="menu-item__desc">Spiced Indian tea served in traditional earthen cup</div>
+            </div>
+            <div class="menu-item__price">₹ 120</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Filter Coffee</div>
+              <div class="menu-item__desc">South Indian style decoction coffee with frothy milk</div>
+            </div>
+            <div class="menu-item__price">₹ 150</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Vada Pav</div>
+              <div class="menu-item__desc">Mumbai's iconic potato fritter in a pav bun with chutneys</div>
+            </div>
+            <div class="menu-item__price">₹ 145</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Paneer Tikka Wrap</div>
+              <div class="menu-item__desc">Chargrilled paneer, peppers &amp; mint chutney in a wrap</div>
+            </div>
+            <div class="menu-item__price">₹ 295</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coolers Panel -->
+      <div class="menu-panel" id="panel-coolers">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Tender Mint Cooler</div>
+              <div class="menu-item__desc">Fresh coconut water, pineapple &amp; crushed mint</div>
+            </div>
+            <div class="menu-item__price">₹ 215</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Spicy Mango Passionfruit</div>
+              <div class="menu-item__desc">Sweet mango with citrus passion fruit &amp; a chili kick</div>
+            </div>
+            <div class="menu-item__price">₹ 265</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Watermelon Basil Lemonade</div>
+              <div class="menu-item__desc">Fresh watermelon juice with basil &amp; lime</div>
+            </div>
+            <div class="menu-item__price">₹ 225</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Peach Iced Tea</div>
+              <div class="menu-item__desc">House-brewed peach tea with fresh lemon slices</div>
+            </div>
+            <div class="menu-item__price">₹ 195</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Litchi Rose Fizz</div>
+              <div class="menu-item__desc">Litchi &amp; rose syrup with sparkling soda water</div>
+            </div>
+            <div class="menu-item__price">₹ 235</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <div class="menu-item__name"><span class="menu-item__veg"></span>Citrus Sunrise</div>
+              <div class="menu-item__desc">Orange, grapefruit &amp; a splash of grenadine</div>
+            </div>
+            <div class="menu-item__price">₹ 245</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-view-all reveal">
+        <a href="#" class="btn-primary">
+          View Full Menu
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MISSION SECTION ===== -->
+  <section class="mission" id="mission">
+    <div class="container">
+      <div class="mission__inner reveal">
+        <p class="section-label">What Happens Here</p>
+        <h2 class="mission__title">Coffee Build Your Base</h2>
+        <p class="mission__subtitle">Crafted with passion, served with soul</p>
+        <div class="mission__divider"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#" class="logo">
+            <img src="images/logo.png" alt="Café Shivam Logo" class="logo__img">
+            <div class="logo__text">Café <span>Shivam</span></div>
+          </a>
+          <p class="footer__brand-desc">A premium cafe experience where every cup tells a story. Globally inspired,
+            locally rooted in Mumbai.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">𝕏</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer__links-col">
+          <h4 class="footer__heading">Quick Links</h4>
+          <a href="#home" class="footer__link">Home</a>
+          <a href="#contact" class="footer__link">Contact Us</a>
+          <a href="#features" class="footer__link">Gallery</a>
+          <a href="#" class="footer__link">Privacy Policy</a>
+          <a href="#" class="footer__link">Terms And Conditions</a>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer__contact-col">
+          <h4 class="footer__heading">Contact Info</h4>
+          <div class="footer__info-item">
+            <span class="footer__info-icon">✉</span>
+            <span>info@cafeshivam.com</span>
+          </div>
+          <div class="footer__info-item">
+            <span class="footer__info-icon">☎</span>
+            <span>+91 70212 03128</span>
+          </div>
+          <div class="footer__info-item">
+            <span class="footer__info-icon">📍</span>
+            <span>Mumbai, Maharashtra</span>
+          </div>
+          <div class="footer__info-item" style="margin-top: 0.75rem;">
+            <span class="footer__info-icon">🕐</span>
+            <span>Mon – Sun: 09:00 – 23:00</span>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer__newsletter-col">
+          <h4 class="footer__heading">Subscribe To Newsletter</h4>
+          <p class="footer__newsletter-desc">Stay updated with our latest brews, events, and exclusive offers.</p>
+          <form class="footer__newsletter-form" id="newsletterForm">
+            <input type="email" class="footer__newsletter-input" placeholder="Your email address" required
+              id="newsletterEmail">
+            <button type="submit" class="footer__newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom -->
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 Café Shivam. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__bottom-link">Privacy Policy</a>
+          <a href="#" class="footer__bottom-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
